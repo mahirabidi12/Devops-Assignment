@@ -42,12 +42,6 @@ Alembic migrations, tests, multi-stage non-root images, a GitHub Actions
 pipeline with a Trivy security gate, a Helm chart, Terraform for VPC + EKS, and
 Prometheus with Grafana.
 
-An earlier capstone (`task-20-capstone`, a TaskBoard app) was removed: its
-domain and architecture tracked the instructor's reference project
-(`reference-devsecops-python/`) closely enough that the rubric's zero-credit
-rule for a direct clone plausibly applied. ClinicDesk reuses the same DevOps
-architecture — which the rubric explicitly allows — around a different
-domain.
 
 ## Pipelines
 
